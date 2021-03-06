@@ -1,0 +1,1 @@
+![](https://github.com/marianachca/PARCIAL-PRIMER-CORTE/blob/main/mapadememoria.jpg)
